@@ -10,7 +10,7 @@ Slack - https://450-sp26.slack.com/archives/C0A8S7J86VD
 * Jonathon Krajeski(Project Manager) - jonathonkrajeski@gmail.com
 * Austin Crenshaw(Lead Developer) - ac1888@uncw.edu
 * Shane Gilchrist(Developer) - sag7827@uncw.edu
-* William Cao(Developer) - sag7827@uncw.edu
+* William Cao(Developer) - wc2754@uncw.edu
 * Jovani Rivera(Developer) - jr4600@uncw.edu
 
 # Features
