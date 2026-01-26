@@ -14,28 +14,23 @@ Slack - https://450-sp26.slack.com/archives/C0A8S7J86VD
 * Jovani Rivera(Developer) - jr4600@uncw.edu
 
 # Features
-* Users can choose between 3 collectable classes
+* Users can collect 3 unique classes throughout the stages
 * Users must navigate through 3 world stages - Austin
-* Fighting enemies through minigames 
-* Music will change as you progress through stages 
-* Collectables throughout stages to improve stats
+* Fighting enemies through minigames based on class - Jon
+* Music while playing 
 * In depth dialogue with NPC’s - William
-* Each class has different combat moves - Jon
-* Played on computer application
 * Variety of enemies
-* Eater eggs to unlock special ending
+* Eater eggs to unlock special ending /later
 * Final boss fight to dictate ending 
 * Turned based combat
 * Save option through menu - Jovani
 * 3 difficulty settings to challenge players
-* Cosmetic options based on classes
-* Hidden unlocked class when beaten in Hard mode
-* Side quest/alternate endings
-* Multiple save slots
+* Main quest
+* Side quests
 * Achievement system for blustering credibility - Shane
 
 # Platform
-* Our mini-RPG will be a Windows desktop application.
+* Played on itch.io.
 
 # Implementation Technologies
 * Game Maker- game development and design
