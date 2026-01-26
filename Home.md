@@ -23,6 +23,8 @@ Slack - https://450-sp26.slack.com/archives/C0A8S7J86VD
 ### 3 Collectible classes throughout the stages- Jon
 ### Multiple stages - Austin
 ### Music while playing - Jon
+
+### Optional
 * In depth dialogue with NPC’s - William
 * Variety of enemies - Jon
 * Eater eggs to unlock special ending - Shane
