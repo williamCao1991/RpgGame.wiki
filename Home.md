@@ -42,7 +42,6 @@ Slack - https://450-sp26.slack.com/archives/C0A8S7J86VD
 > * Language- Game Maker Language(GML)
 
 # User Roles
-Game Player - Has access to final renditions of game. Able to play through it fully and experience all polished and complete features.
-***
+Game Player - Has access to final renditions of game. Able to play through it fully and experience all polished and complete features.  
 Game Tester - Designated player that tests versions of the game. Looking for flaws, bugs, etc. to fix and ways to improve features.
 
