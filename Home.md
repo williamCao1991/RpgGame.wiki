@@ -40,3 +40,6 @@ Slack - https://450-sp26.slack.com/archives/C0A8S7J86VD
 # Implementation Technologies
 * Game Maker- game development and design
 > * Language- Game Maker Language(GML)
+
+# User Roles
+
