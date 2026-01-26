@@ -14,15 +14,17 @@ Slack - https://450-sp26.slack.com/archives/C0A8S7J86VD
 * Jovani Rivera(Developer) - jr4600@uncw.edu
 
 # Features
-## Main Quest - William
-## Map and navigation through stage/s - Austin
-## NPC - William
-## One class - Jon
-## Turn based combat - Jon
-## Save option through menu - Jovani
-### 3 Collectible classes throughout the stages- Jon
-### Multiple stages - Austin
-### Music while playing - Jon
+## Must have
+* Main Quest - William
+* Map and navigation through stage/s - Austin
+* NPC - William
+* One class - Jon
+* Turn based combat - Jon
+* Save option through menu - Jovani
+## Should have
+* 3 Collectible classes throughout the stages- Jon
+* Multiple stages - Austin
+* Music while playing - Jon
 
 ### Optional
 * In depth dialogue with NPC’s - William
