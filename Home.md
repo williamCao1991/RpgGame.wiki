@@ -14,19 +14,21 @@ Slack - https://450-sp26.slack.com/archives/C0A8S7J86VD
 * Jovani Rivera(Developer) - jr4600@uncw.edu
 
 # Features
-* Users can collect 3 unique classes throughout the stages
-* Users must navigate through 3 world stages - Austin
-* Fighting enemies through minigames based on class - Jon
-* Music while playing 
+## Main Quest - William
+## Map and navigation through stage/s - Austin
+## NPC - William
+## One class - Jon
+## Turn based combat - Jon
+## Save option through menu - Jovani
+### 3 Collectible classes throughout the stages- Jon
+### Multiple stages - Austin
+### Music while playing - Jon
 * In depth dialogue with NPC’s - William
-* Variety of enemies
-* Eater eggs to unlock special ending /later
-* Final boss fight to dictate ending 
-* Turned based combat
-* Save option through menu - Jovani
-* 3 difficulty settings to challenge players
-* Main quest
-* Side quests
+* Variety of enemies - Jon
+* Eater eggs to unlock special ending - Shane
+* Final boss fight to dictate ending - William
+* 3 difficulty settings to challenge players - Jovani
+* Side quests - William
 * Achievement system for blustering credibility - Shane
 
 # Platform
