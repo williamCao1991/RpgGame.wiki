@@ -1,3 +1,2 @@
 # Achievements List Page
-![alt](url)
-[ACFrOgC2dAcknjIHQUwog_lZ7q8C-DZdYI-SxjDjEkj3xuqTB-0NIFBbAVjiSSq6SXeaTzsNiS4z8IL4pAVrUTr8uwV2sKToBH595YZIXza3T-8WuxK-dZ2pB73mioi226KmwnQwHJXU6jOTMwOVMdmKkGoHb9jV0FrKnbl8Nw==.pdf](https://github.com/user-attachments/files/24853231/ACFrOgC2dAcknjIHQUwog_lZ7q8C-DZdYI-SxjDjEkj3xuqTB-0NIFBbAVjiSSq6SXeaTzsNiS4z8IL4pAVrUTr8uwV2sKToBH595YZIXza3T-8WuxK-dZ2pB73mioi226KmwnQwHJXU6jOTMwOVMdmKkGoHb9jV0FrKnbl8Nw.pdf)
+<img width="1277" height="723" alt="Screenshot 2026-01-26 001517" src="https://github.com/user-attachments/assets/d6ca20c4-2f32-47b3-9b4f-ae5759d4ebb9" />
