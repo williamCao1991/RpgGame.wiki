@@ -15,6 +15,8 @@ Slack - https://450-sp26.slack.com/archives/C0A8S7J86VD
 
 # Features
 ## Must have
+You only need to prototype these "Must Haves"
+
 * Main Quest - William
 * Map and navigation through stage/s - Austin
 * NPC - William
