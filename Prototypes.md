@@ -44,7 +44,8 @@ Resolution page
 Prototype made by Jovani Rivera-Hernandez
 # Combat Screen
 
-[Combat Prototype.pdf](https://github.com/user-attachments/files/24919641/Combat.Prototype.pdf)
+<img width="2178" height="2778" alt="Combat Prototype-1" src="https://github.com/user-attachments/assets/4f2bf1ce-b9b5-43fa-8208-824e2070bae4" />
+
 User Actions
 * Esc to pause
 ** Go to pause screen
@@ -69,3 +70,5 @@ System Reactions
 *** Timer starts as soon as mage attack is up
 ** Rogue mini-game
 *** Player chooses number, system determines whether it is a success
+
+Prototype made by Jonathon Krajeski
