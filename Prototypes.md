@@ -80,6 +80,8 @@ Prototype made by Jonathon Krajeski
 
 * Main quest when clicked; it will drop a mini pop-up box of text about the main quest. 
 
+Prototype by William C
+
 
 # Side Quest 
 ![IMG_3967](https://github.com/user-attachments/assets/39045906-a8de-4bbe-a5b2-296464774d9d)
@@ -93,4 +95,6 @@ Prototype made by Jonathon Krajeski
 
 ### System Re-Action
 * The Side quest full description will pop up into the user screen as a mini pop-up, showcasing the full description from the NPC's interaction with the user. 
+
+Prototype by William C
 
