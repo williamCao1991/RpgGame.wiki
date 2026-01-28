@@ -13,3 +13,30 @@
 * The "back" button can be used to exit out of the achievements page at any time.<br>  
 Prototype by Shane Gilchrist
 
+
+
+
+
+
+
+
+
+# Setting's Page
+
+![166ef9af-02cc-4720-ba46-a3d2b3f079a8](https://github.com/user-attachments/assets/52d58201-801d-4f33-ac8c-aba126696c31)
+* User able to change sound by clicking the "-" and "+" buttons
+* User would click controls button and a new page would appear where the user would be then able to change key binds
+* User would click on the resolution button and a new page would appear with resolution options (3)
+* User can change difficulty by clicking the provided difficulty options (easy, medium, hard)
+* User able to leave setting's page at any time by clicking the 'X' at the top right 
+
+Controls page
+* user would be able to change any of the key binds by clicking the key bind they want to change and enter the new key bind
+* User can leave the controls page at any time by clicking the 'X' at the top right
+
+Resolution page
+* user can change the resolution of the game by selecting one of the 3 options
+* user can leave the resolution page at anytime by clicking the 'X' at the top right
+
+Prototype made by Jovani Rivera-Hernandez
+
