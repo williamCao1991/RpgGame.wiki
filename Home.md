@@ -23,6 +23,7 @@ You only need to prototype these "Must Haves"
 * One class - Jon
 * Turn based combat - Jon
 * Save option through menu - Jovani
+* Home Screen - Shane
 ## Should have
 * 3 Collectible classes throughout the stages- Jon
 * Multiple stages - Austin
