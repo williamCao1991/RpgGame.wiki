@@ -66,6 +66,31 @@ Prototype made by Jovani Rivera-Hernandez
 Prototype made by Jonathon Krajeski
 
 
-#Main Quest
+# Main Quest
+![IMG_3965](https://github.com/user-attachments/assets/f6a5d944-83d7-4559-ab11-5547520fe345)
 
-![alt](url)
+* The main quest will be similar to Side Quest as well, and will be apparent and will automatically update after each story's progressive checkpoint is manually made. 
+* The Main quest will pop up on the User screen whenever it is first introduced as a prompt Text on the screen. 
+
+### User Actions
+* The main quest is usually non-interactive unless in the pause menu
+* The main quest can be clicked on the right side of the pause menu
+
+### System Re-Action
+
+* Main quest when clicked; it will drop a mini pop-up box of text about the main quest. 
+
+
+# Side Quest 
+![IMG_3967](https://github.com/user-attachments/assets/39045906-a8de-4bbe-a5b2-296464774d9d)
+
+* Similar to the main quest but slightly lighter in font,  with a question mark(?) to signify a difference from a star to the Main quest.
+* The Side quest is only obtained by Non-Player characters in the game. 
+* Side quests would not be apparent or deliberately known to the user when first acquired.
+
+### User Actions
+* User clicks on the side quest area in the pause menu
+
+### System Re-Action
+* The Side quest full description will pop up into the user screen as a mini pop-up, showcasing the full description from the NPC's interaction with the user. 
+
