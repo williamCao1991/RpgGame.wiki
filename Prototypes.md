@@ -1,3 +1,6 @@
+# Flow Chart
+<img width="4512" height="1797" alt="Flow Chart" src="https://github.com/user-attachments/assets/3adcc05f-5682-408d-a356-3c44d54eeafd" />
+
 # Achievements List Page  
 
 <img width="720" height="480" alt="Screenshot 2026-01-26 001517" src="https://github.com/user-attachments/assets/d6ca20c4-2f32-47b3-9b4f-ae5759d4ebb9" /><br>
