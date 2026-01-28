@@ -98,3 +98,16 @@ Prototype by William C
 
 Prototype by William C
 
+#Stage Maps
+[Uploading silly game maps.pdf…]()
+
+* There are at present 5 stages, 3 main stages, the starting stage, and the boss stage.
+* Each stage has several main areas to explore and different items and enemies to find and fight.
+
+### User Actions
+* User utilizing WASD is able to navigate the different stages.
+
+### System Re-Action
+* The camera follows the player avatar to ensure the character remains in frame.
+
+Prototype by Austin C.
