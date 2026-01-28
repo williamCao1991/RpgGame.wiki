@@ -42,4 +42,30 @@ Resolution page
 * user can leave the resolution page at anytime by clicking the 'X' at the top right
 
 Prototype made by Jovani Rivera-Hernandez
+# Combat Screen
 
+[Combat Prototype.pdf](https://github.com/user-attachments/files/24919641/Combat.Prototype.pdf)
+User Actions
+* Esc to pause
+** Go to pause screen
+* Change class button
+* Combat mini-game
+** Adventurer/Knight
+*** Slider/timing mini-game
+** Mage
+*** Typing mini-game
+** Rogue
+*** Higher lower mini-game
+System Reactions
+* Esc brings up the pause menu
+* Combat occurs, user chooses actions for turn
+** End turn button starts dequeuing
+** Options to add to turn: Attack/recover/Charge/Class change
+* User ends turn and dequeuing starts
+** Charge = skip turn, but regain 3x ENG
+** Adventurer/Knight mini-game
+*** Slider starts going back and forth when class attack is up
+** Mage mini-game
+*** Timer starts as soon as mage attack is up
+** Rogue mini-game
+*** Player chooses number, system determines whether it is a success
