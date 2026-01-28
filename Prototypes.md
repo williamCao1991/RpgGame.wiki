@@ -99,7 +99,7 @@ Prototype by William C
 Prototype by William C
 
 #Stage Maps
-
+[silly game maps.pdf](https://github.com/user-attachments/files/24921615/silly.game.maps.pdf)
 
 * There are at present 5 stages, 3 main stages, the starting stage, and the boss stage.
 * Each stage has several main areas to explore and different items and enemies to find and fight.
