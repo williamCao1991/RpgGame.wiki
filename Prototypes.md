@@ -1,5 +1,5 @@
 # Flow Chart
-<img width="1080" height="720" alt="Flow Chart" src="https://github.com/user-attachments/assets/3adcc05f-5682-408d-a356-3c44d54eeafd" />
+<img width="3263" height="1407" alt="Flow Chart" src="https://github.com/user-attachments/assets/1e8dac00-37c4-4eaa-9da1-af174925792c" />
 
 # Achievements List Page  
 
