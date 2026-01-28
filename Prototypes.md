@@ -44,7 +44,7 @@ Resolution page
 Prototype made by Jovani Rivera-Hernandez
 # Combat Screen
 
-<img width="2178" height="2778" alt="Combat Prototype-1" src="https://github.com/user-attachments/assets/4f2bf1ce-b9b5-43fa-8208-824e2070bae4" />
+<img width="800" height="1100" alt="Combat Prototype-1" src="https://github.com/user-attachments/assets/4f2bf1ce-b9b5-43fa-8208-824e2070bae4" />
 
 User Actions
 * Esc to pause
