@@ -98,11 +98,11 @@ Prototype by William C
 
 Prototype by William C
 
-#NPC
+# NPC
 ![IMG_3966 (3)](https://github.com/user-attachments/assets/06358075-8a3d-4688-87a6-7ab0feb377fc)
 
 
-#Stage Maps
+# Stage Maps
 
 <img width="287" height="197" alt="starting_cave" src="https://github.com/user-attachments/assets/de7ae7b5-f162-4de0-b4da-cb002191fdb5" />
 
