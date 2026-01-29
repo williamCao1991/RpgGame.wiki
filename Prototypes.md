@@ -98,6 +98,10 @@ Prototype by William C
 
 Prototype by William C
 
+#NPC
+![IMG_3966 (3)](https://github.com/user-attachments/assets/06358075-8a3d-4688-87a6-7ab0feb377fc)
+
+
 #Stage Maps
 [silly game maps.pdf](https://github.com/user-attachments/files/24921615/silly.game.maps.pdf)
 
