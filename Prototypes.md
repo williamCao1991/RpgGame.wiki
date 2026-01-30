@@ -5,8 +5,8 @@
 # Main Menu Screen  
 
 <img width="671" height="442" alt="Screenshot 2026-01-29 232658" src="https://github.com/user-attachments/assets/df267934-8861-4113-9cca-a875f9595663" />
-<br> 
-* * When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application<br> 
+
+* When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application  
 * Background image of the home-screen is scenery resembling the game's environment.<br>
 
 <img width="681" height="245" alt="Screenshot 2026-01-29 232705" src="https://github.com/user-attachments/assets/247923ae-13f7-49be-93d7-25bc178e3b0b" />
