@@ -10,23 +10,23 @@
 * Background image of the home-screen is scenery resembling the game's environment.<br>
 
 <img width="681" height="245" alt="Screenshot 2026-01-29 232705" src="https://github.com/user-attachments/assets/247923ae-13f7-49be-93d7-25bc178e3b0b" />
-<br>
+
 * When the user clicks on load game, a pop-up appears in front of the home-screen showing save information.  
 * User is asked to confirm to load the game.  
 * If no save file is found, user is prompted to create new save.<br>
 
 
 <img width="682" height="280" alt="Screenshot 2026-01-29 232606" src="https://github.com/user-attachments/assets/c073f9c0-9c1b-4b55-9392-503c83f74ae0" />
-<br>
+
 * If user selects to load new game, the first possibility is there is already a save state.  
 * The user will be asked if they want to over-ride their previous save state to create a new one.<br>
 
 <img width="686" height="244" alt="Screenshot 2026-01-29 232634" src="https://github.com/user-attachments/assets/47cdb75a-7838-4a4c-9590-da334d3fb0be" />
-<br>
+
 * If no save state is found when a user prompts to create a new game, a new game is automatically loaded up.<br>
 
 <img width="668" height="257" alt="Screenshot 2026-01-29 232644" src="https://github.com/user-attachments/assets/ece392fb-5e0f-491e-8e2b-f37a06feb233" />
-<br>
+
 * If the user clicks on Quit in main menu, a pop-up will have the user confirm to quit the game.  
 * If user selects yes, the application shuts down. If they select no, the pop-up closes and they are returned to the main menu.<br>
 
