@@ -1,11 +1,12 @@
 # Flow Chart
 <img width="720" height="480" alt="Flow Chart" src="https://github.com/user-attachments/assets/1e8dac00-37c4-4eaa-9da1-af174925792c" />
+<br>
 
 # Main Menu Screen  
 
 <img width="671" height="442" alt="Screenshot 2026-01-29 232658" src="https://github.com/user-attachments/assets/df267934-8861-4113-9cca-a875f9595663" />
-<br>  <br>
-* When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application<br> 
+<br> 
+* * When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application<br> 
 * Background image of the home-screen is scenery resembling the game's environment.<br>
 
 <img width="681" height="245" alt="Screenshot 2026-01-29 232705" src="https://github.com/user-attachments/assets/247923ae-13f7-49be-93d7-25bc178e3b0b" />
