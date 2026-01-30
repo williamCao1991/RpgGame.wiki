@@ -1,6 +1,33 @@
 # Flow Chart
 <img width="720" height="480" alt="Flow Chart" src="https://github.com/user-attachments/assets/1e8dac00-37c4-4eaa-9da1-af174925792c" />
 
+# Main Menu Screen  
+<img width="671" height="442" alt="Screenshot 2026-01-29 232658" src="https://github.com/user-attachments/assets/df267934-8861-4113-9cca-a875f9595663" />
+<br>
+* When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application  
+* Background image of the home-screen is scenery resembling the game's environment.<br>
+
+<img width="681" height="245" alt="Screenshot 2026-01-29 232705" src="https://github.com/user-attachments/assets/247923ae-13f7-49be-93d7-25bc178e3b0b" />
+<br>
+* When the user clicks on load game, a pop-up appears in front of the home-screen showing save information.  
+* User is asked to confirm to load the game.  
+* If no save file is found, user is prompted to create new save.<br>
+
+
+<img width="682" height="280" alt="Screenshot 2026-01-29 232606" src="https://github.com/user-attachments/assets/c073f9c0-9c1b-4b55-9392-503c83f74ae0" />
+<br>
+* If user selects to load new game, the first possibility is there is already a save state.  
+* The user will be asked if they want to over-ride their previous save state to create a new one.<br>
+
+<img width="686" height="244" alt="Screenshot 2026-01-29 232634" src="https://github.com/user-attachments/assets/47cdb75a-7838-4a4c-9590-da334d3fb0be" />
+<br>
+* If no save state is found when a user prompts to create a new game, a new game is automatically loaded up.<br>
+
+<img width="668" height="257" alt="Screenshot 2026-01-29 232644" src="https://github.com/user-attachments/assets/ece392fb-5e0f-491e-8e2b-f37a06feb233" />
+<br>
+* If the user clicks on Quit in main menu, a pop-up will have the user confirm to quit the game.  
+* If user selects yes, the application shuts down. If they select no, the pop-up closes and they are returned to the main menu.<br>
+
 # Achievements List Page  
 
 <img width="720" height="480" alt="Screenshot 2026-01-26 001517" src="https://github.com/user-attachments/assets/d6ca20c4-2f32-47b3-9b4f-ae5759d4ebb9" /><br>
@@ -9,7 +36,7 @@
 
 <img width="720" height="480" alt="Screenshot 2026-01-26 001552" src="https://github.com/user-attachments/assets/f761fcc8-9cc2-47fc-88ba-48cb6d077133" /><br>
 * As achievements are completed, their image will appear and the text box containing description will fill in transparency.
-* Completed achievements will have an image which resembles the achievement while incompleted achievements will stay with a '?' symbol.<br>
+* Completed achievements will have an image which resembles the achievement while incomplete achievements will stay with a '?' symbol.<br>
 
 <img width="720" height="480" alt="Screenshot 2026-01-26 001527" src="https://github.com/user-attachments/assets/08d8ad7a-e1e5-426f-85c0-f30723e3aafb" /><br>
 * Users can utilize side scroll bar to see achievements at the end of the achievements page.  
