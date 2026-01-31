@@ -28,7 +28,28 @@
 <img width="668" height="257" alt="Screenshot 2026-01-29 232644" src="https://github.com/user-attachments/assets/ece392fb-5e0f-491e-8e2b-f37a06feb233" />
 
 * If the user clicks on Quit in main menu, a pop-up will have the user confirm to quit the game.  
-* If user selects yes, the application shuts down. If they select no, the pop-up closes and they are returned to the main menu.<br>
+* If user selects yes, the application shuts down. If they select no, the pop-up closes and they are returned to the main menu.<br>  
+
+Prototype made by Shane Gilchrist  
+
+# Pause Menu  
+
+![20260131_222502364_iOS 2](https://github.com/user-attachments/assets/835ae8f4-1d2a-4037-99a0-a0d0825f8345)
+
+* If the user presses the pause screen key during the game, a new window shows the pause screen. This includes the pause screen title and four options to continue, safe, and exit the current game as well as access the setting's page.  
+* If the user selects continue game, then they are brought back to the previous game state.<br>
+
+![20260131_222502364_iOS](https://github.com/user-attachments/assets/30ff8c5a-d528-4e9b-a1eb-bbc532734420)
+
+* If the users saves their game progress using "Save Game", a pop-up will prompt them to override any previous save file before the game is saved.  
+* If there is no previous save file, the game is automatically saved.<br>
+
+![20260131_222502364_iOS 1](https://github.com/user-attachments/assets/3a37d586-7471-4eff-8704-0b2b7a80e11e)
+
+* If the user clicks on exit game, a pop-up appears which warns users to save any progress before they exit to the main menu.  
+* If users select yes, they are sent to the main menu. If they select no, they are brought back to the pause menu.<br>
+
+Prototype by Shane Gilchrist   
 
 # Achievements List Page  
 
