@@ -131,6 +131,40 @@ Prototype by William C
 ![IMG_3966 (3)](https://github.com/user-attachments/assets/06358075-8a3d-4688-87a6-7ab0feb377fc)
 
 
+
+
+User Action
+
+* Using the interact button; user can click and skip dialogue if they have played the game before
+* User can re-interact with the NPC, allowing them to see the dialogue again. 
+
+
+System Re-Action
+
+* The NPC will show the prompted dialogue manually made for the user.
+* The NPC once interacted again and forward from then on after the initial interaction. They will provide a shorter and direct prompt for the user to quickly remember the main takeaways from the NPC.
+
+Prototype by William C
+
+
+
+
+
+# In-Depth Dialogue(Optional) 
+![IMG_3964](https://github.com/user-attachments/assets/1c87ec89-f10e-4974-9938-e83d08efa715)
+
+* The additional feature will have the user have an additional dialogue option that will allow the user to interact with the NPC AI(either illama for local build initially, or will go for Claude or Gemini) 
+* The User will have their action be manually inputted by their own imagination, and the AI will check for keywords and output a filtered response that will either give them a hint towards the main objective or be a comedic statement. 
+
+User Action
+* User can select default prompts, manually added, or an additional text box that the user can add their own response to the NPC. 
+
+System Reaction
+
+* The NPC or AI will return to the user either a generated response to the user's unique statement or the closest response first if it's a certain degree of similarity to the defaults. 
+
+Prototype by William C
+
 # Stage Maps
 
 <img width="287" height="197" alt="starting_cave" src="https://github.com/user-attachments/assets/de7ae7b5-f162-4de0-b4da-cb002191fdb5" />
