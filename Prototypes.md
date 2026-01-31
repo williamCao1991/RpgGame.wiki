@@ -6,7 +6,7 @@
 
 <img width="671" height="442" alt="Screenshot 2026-01-29 232658" src="https://github.com/user-attachments/assets/df267934-8861-4113-9cca-a875f9595663" />
 
-* When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application  
+* When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application.  
 * Background image of the home-screen is scenery resembling the game's environment.<br>
 
 <img width="681" height="245" alt="Screenshot 2026-01-29 232705" src="https://github.com/user-attachments/assets/247923ae-13f7-49be-93d7-25bc178e3b0b" />
@@ -36,7 +36,7 @@ Prototype made by Shane Gilchrist
 
 ![20260131_222502364_iOS 2](https://github.com/user-attachments/assets/835ae8f4-1d2a-4037-99a0-a0d0825f8345)
 
-* If the user presses the pause screen key during the game, a new window shows the pause screen. This includes the pause screen title and four options to continue, safe, and exit the current game as well as access the setting's page.  
+* If the user presses the pause screen key during the game, a new window shows the pause screen. This includes the pause screen title and four options to continue, save, and exit the current game as well as access the setting's page.  
 * If the user selects continue game, then they are brought back to the previous game state.<br>
 
 ![20260131_222502364_iOS](https://github.com/user-attachments/assets/30ff8c5a-d528-4e9b-a1eb-bbc532734420)
