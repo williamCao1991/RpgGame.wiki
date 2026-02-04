@@ -2,8 +2,6 @@
 ![User Flow(ReImagined) (1)](https://github.com/user-attachments/assets/80f060b6-0c05-4bb3-95ce-089b6ab49c95)
 
 
-
-
 # Main Menu Screen  
 
 <img width="671" height="442" alt="Screenshot 2026-01-29 232658" src="https://github.com/user-attachments/assets/df267934-8861-4113-9cca-a875f9595663" />
@@ -33,12 +31,17 @@
 ### User Actions
 * Users can select "New Game" inside of the Main Menu page.
 * If a save file is found, users can confirm the save, and override the old save file.
-### System Requirements
+### System Reaction
 * If user selects new game, it must determine if the user has a previous save file.
 * If a save file is detected, the user must confirm to override the previous save file in order to create a new game.
 
 <img width="686" height="244" alt="Screenshot 2026-01-29 232634" src="https://github.com/user-attachments/assets/47cdb75a-7838-4a4c-9590-da334d3fb0be" />
 
+### Scenario
+* If the user selects "New Game" from the Main Menu screen, they may not have a previous save state available, therefore the game can automatically start a new game. 
+### User Actions
+* The user selects "New Game" from the Main Menu Screen.
+### System Reaction
 * If no save state is found when a user prompts to create a new game, a new game is automatically loaded up.<br>
 
 <img width="668" height="257" alt="Screenshot 2026-01-29 232644" src="https://github.com/user-attachments/assets/ece392fb-5e0f-491e-8e2b-f37a06feb233" />
