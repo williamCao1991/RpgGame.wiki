@@ -16,7 +16,7 @@
 * Users can load game files from previous sessions if they were saved prior to exiting.
 * When the user clicks on load game, a pop-up appears in front of the home-screen showing save information.  
 ### User Action
-* The user can select "Load Game" from the main menu
+* The user can select "Load Game" from the main menu.
 * If there is a saved file, the user must confirm to load the game.  
 * If there is no save file, the user must confirm to create a new save.
 ### System Reaction
@@ -26,8 +26,14 @@
 
 <img width="682" height="280" alt="Screenshot 2026-01-29 232606" src="https://github.com/user-attachments/assets/c073f9c0-9c1b-4b55-9392-503c83f74ae0" />
 
-* If user selects to load new game, the first possibility is there is already a save state.  
-* The user will be asked if they want to over-ride their previous save state to create a new one.<br>
+### Scenario
+* Users can load a new game if they have not created a save file, or if they want to start their progress over again.
+### User Actions
+* Users can select "New Game" inside of the Main Menu page.
+* If a save file is found, users can confirm the save, and override the old save file.
+### System Requirements
+* If user selects new game, it must determine if the user has a previous save file.
+* If a save file is detected, the user must confirm to override the previous save file in order to create a new game.
 
 <img width="686" height="244" alt="Screenshot 2026-01-29 232634" src="https://github.com/user-attachments/assets/47cdb75a-7838-4a4c-9590-da334d3fb0be" />
 
