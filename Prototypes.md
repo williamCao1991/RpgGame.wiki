@@ -210,7 +210,7 @@ Prototype by William C
 
 ### System Re-Action
 1a. The camera follows the player avatar to ensure the character remains in frame.
-1b. Random chance to encounter enemies of different types and amount based on stage and percentages, with 3 different types per stage and encounter amounts ranging from 1-4. Only occurs on the 3 main stages.
+1b. Random chance to encounter enemies of different types and amount based on stage and weighted percentages, with 3 different types per stage and encounter amounts ranging from 1-4. Only occurs on the 3 main stages.
 2a. Collectible object gets removed from world map and gets registered to characters inventory. 
 2b. In the event all 3 class collectibles for the same class are picked up, unlock that class. 
 2c. In the event all 3 boss unlock items are collected gain access to the boss stage from stage 3.
