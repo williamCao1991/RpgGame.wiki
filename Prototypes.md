@@ -205,16 +205,18 @@ Prototype by William C
 
 ### User Actions
 1. User utilizing WASD is able to navigate the different stages.
-2. User walks into class collectible or boss access key.
-3. Player reaching exit at the end of the stage.
+2. User walks into barrier object such as walls, trees, crystals.
+3. User walks into class collectible or boss access key.
+4. Player reaching exit at the end of the stage.
 
 ### System Re-Action
 1a. The camera follows the player avatar to ensure the character remains in frame.
 1b. Random chance to encounter enemies of different types and amount based on stage and weighted percentages, with 3 different types per stage and encounter amounts ranging from 1-4. Only occurs on the 3 main stages.
-2a. Collectible object gets removed from world map and gets registered to characters inventory. 
-2b. In the event all 3 class collectibles for the same class are picked up, unlock that class. 
-2c. In the event all 3 boss unlock items are collected gain access to the boss stage from stage 3.
-3a. Player avatar proceeds to next stage.
-3b. In the event player does not have all 3 boss unlock collectibles prevent access to boss stage from stage 3 and informing player how many boss unlock collectibles they are missing.
+2a. Prevents avatar from moving over or past barrier object.
+3a. Collectible object gets removed from world map and gets registered to characters inventory. 
+3b. In the event all 3 class collectibles for the same class are picked up, unlock that class. 
+3c. In the event all 3 boss unlock items are collected gain access to the boss stage from stage 3.
+4a. Player avatar proceeds to next stage.
+4b. In the event player does not have all 3 boss unlock collectibles prevent access to boss stage from stage 3 and informing player how many boss unlock collectibles they are missing.
 
 Prototype by Austin C.
