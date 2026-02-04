@@ -10,6 +10,12 @@
 * When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application.  
 * Background image of the home-screen is scenery resembling the game's environment.<br>
 
+### User Action
+* To open the game, user starts the application on their computer.
+
+### System Reaction
+* The game loads up assets/resources and brings user to main menu.
+
 <img width="681" height="245" alt="Screenshot 2026-01-29 232705" src="https://github.com/user-attachments/assets/247923ae-13f7-49be-93d7-25bc178e3b0b" />
 
 ### Scenario
