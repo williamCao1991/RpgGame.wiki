@@ -46,8 +46,16 @@
 
 <img width="668" height="257" alt="Screenshot 2026-01-29 232644" src="https://github.com/user-attachments/assets/ece392fb-5e0f-491e-8e2b-f37a06feb233" />
 
-* If the user clicks on Quit in main menu, a pop-up will have the user confirm to quit the game.  
-* If user selects yes, the application shuts down. If they select no, the pop-up closes and they are returned to the main menu.<br>  
+### Scenario
+* Users can exit the application by selecting the "Quit Game" option. Once confirmed, the application will shut down.
+
+### User Actions
+* The user selects "Quit Game".
+* Once prompted to confirm, user can select "Yes" or "No" in order to close game or return to main menu.
+
+### System Reaction
+* Once the user selects "Quit Game", the system displays a pop-up which asks the user to confirm the quit.
+* If user confirms quit and selects yes, the system closes down the application. If they select no, the user is returned to the main menu. 
 
 Prototype made by Shane Gilchrist  
 
