@@ -6,60 +6,62 @@
 
 <img width="671" height="442" alt="Screenshot 2026-01-29 232658" src="https://github.com/user-attachments/assets/df267934-8861-4113-9cca-a875f9595663" />
 
-### Scenario
+### Main Menu Scenario
 * When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application.  
 * Background image of the home-screen is scenery resembling the game's environment.<br>
 
-### User Action
+### Main Menu User Action
 * To open the game, user starts the application on their computer.
+* Inside the main menu, users can click the settings box
 
-### System Reaction
+### Main Menu System Reaction
 * The game loads up assets/resources and brings user to main menu.
+* After the settings box is selected, the game window changes from the main menu to the settings menu.
 
 <img width="681" height="245" alt="Screenshot 2026-01-29 232705" src="https://github.com/user-attachments/assets/247923ae-13f7-49be-93d7-25bc178e3b0b" />
 
-### Scenario
+### Load Game Scenario
 * Users can load game files from previous sessions if they were saved prior to exiting.
 * When the user clicks on load game, a pop-up appears in front of the home-screen showing save information.  
-### User Action
+### Load Game User Action
 * The user can select "Load Game" from the main menu.
 * If there is a saved file, the user must confirm to load the game.  
 * If there is no save file, the user must confirm to create a new save.
-### System Reaction
+### Load Game System Reaction
 * Once the user clicks on "Load Game", the system displays a pop-up window prompting if the user wants to load their previous save file.
 * If no save file is found, user is prompted to create new save.<br>
 
 
 <img width="682" height="280" alt="Screenshot 2026-01-29 232606" src="https://github.com/user-attachments/assets/c073f9c0-9c1b-4b55-9392-503c83f74ae0" />
 
-### Scenario
+### Save Found Scenario
 * Users can load a new game if they have not created a save file, or if they want to start their progress over again.
-### User Actions
+### Save Found User Actions
 * Users can select "New Game" inside of the Main Menu page.
 * If a save file is found, users can confirm the save, and override the old save file.
-### System Reaction
+### Save Found System Reaction
 * If user selects new game, it must determine if the user has a previous save file.
 * If a save file is detected, the user must confirm to override the previous save file in order to create a new game.
 
 <img width="686" height="244" alt="Screenshot 2026-01-29 232634" src="https://github.com/user-attachments/assets/47cdb75a-7838-4a4c-9590-da334d3fb0be" />
 
-### Scenario
+### Save Not Found Scenario
 * If the user selects "New Game" from the Main Menu screen, they may not have a previous save state available, therefore the game can automatically start a new game. 
-### User Actions
+### Save Not Found User Actions
 * The user selects "New Game" from the Main Menu Screen.
-### System Reaction
+### Save Not Found System Reaction
 * If no save state is found when a user prompts to create a new game, a new game is automatically loaded up.<br>
 
 <img width="668" height="257" alt="Screenshot 2026-01-29 232644" src="https://github.com/user-attachments/assets/ece392fb-5e0f-491e-8e2b-f37a06feb233" />
 
-### Scenario
+### Quit Game Scenario
 * Users can exit the application by selecting the "Quit Game" option. Once confirmed, the application will shut down.
 
-### User Actions
+### Quit Game User Actions
 * The user selects "Quit Game".
 * Once prompted to confirm, user can select "Yes" or "No" in order to close game or return to main menu.
 
-### System Reaction
+### Quit Game System Reaction
 * Once the user selects "Quit Game", the system displays a pop-up which asks the user to confirm the quit.
 * If user confirms quit and selects yes, the system closes down the application. If they select no, the user is returned to the main menu. 
 
@@ -69,13 +71,32 @@ Prototype made by Shane Gilchrist
 
 ![20260131_222502364_iOS 2](https://github.com/user-attachments/assets/835ae8f4-1d2a-4037-99a0-a0d0825f8345)
 
-* If the user presses the pause screen key during the game, a new window shows the pause screen. This includes the pause screen title and four options to continue, save, and exit the current game as well as access the setting's page.  
-* If the user selects continue game, then they are brought back to the previous game state.<br>
+### Pause Menu Scenario
+* If the user presses the pause screen key during the game, a new window displays the Pause Screen. This includes the Pause Screen title, and four options to continue, save, and exit the game as well as access the setting's page.
+
+### Pause Menu User Action
+* User presses the pause screen key while the gameplay is running.
+* In the pause screen, users can select continue game to return to the gameplay screen.
+* Users can click on the setting's box inside of the pause menu to access the settings window.
+
+### Pause Menu System Reaction
+* Once user presses the pause screen key, the pause screen menu will display and the gameplay will freeze.
+* If the user selects "Continue Game" inside of the pause screen, the screen switches back to the gameplay screen, and the gameplay resumes from current state.
+* Once the user clicks the settings box, the settings window will open in front of pause screen.
 
 ![20260131_222502364_iOS](https://github.com/user-attachments/assets/30ff8c5a-d528-4e9b-a1eb-bbc532734420)
 
-* If the users saves their game progress using "Save Game", a pop-up will prompt them to override any previous save file before the game is saved.  
-* If there is no previous save file, the game is automatically saved.<br>
+### Save Game Scenario
+* Inside the pause screen, the user can select, "Save Game" in order to save all progress up to and including current game state. This can be used to access and load previous games during new sessions. The user can save their game for the first time as well as override an existing save state. Users are always prompted to confirm the save.
+
+### Save Game User Actions
+* While on the pause screen, users can click "Save Game" if they want to save their current progress.
+* Inside of the confirmation prompt, users can select "Yes" or "No" to confirm the new save.
+
+### Save Game System Reaction
+* One the user selects "Save Game" the system displays a pop-up which states the date of the last save preformed. It also asks users to confirm if they would like to save the current state of the game.
+* If the user selects "Yes", the current save state, if any, is replaced with the new data for the current game state. Once saving is successful, confirmation is displayed and the user is returned to the pause screen.
+* If the user selects "No", the pop-up closes, and the user is returned to the pause screen. No modifications to the save file/state are made.
 
 ![20260131_222502364_iOS 1](https://github.com/user-attachments/assets/3a37d586-7471-4eff-8704-0b2b7a80e11e)
 
