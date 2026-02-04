@@ -1,7 +1,8 @@
 # Flow Chart
-![Screenshot 2026-02-04 130332](https://github.com/user-attachments/assets/3b51b170-6377-464d-bd7f-1445b530b7a5)
+![User Flow(ReImagined) (1)](https://github.com/user-attachments/assets/80f060b6-0c05-4bb3-95ce-089b6ab49c95)
 
-<
+
+
 
 # Main Menu Screen  
 
@@ -137,6 +138,10 @@ Prototype made by Jonathon Krajeski
 * The main quest will be similar to Side Quest as well, and will be apparent and will automatically update after each story's progressive checkpoint is manually made. 
 * The Main quest will pop up on the User screen whenever it is first introduced as a prompt Text on the screen. 
 
+Scenarios
+* User completes a step of the main quest, then a new step statement will appear in the main quest, directing the user to a new stage.
+* User can click on the main quest section in the pause menu, allowing a full description of the main quest and the step the user is at, and the NPC interaction with the user. 
+
 ### User Actions
 * The main quest is usually non-interactive unless in the pause menu
 * The main quest can be clicked on the right side of the pause menu
@@ -155,6 +160,10 @@ Prototype by William C
 * The Side quest is only obtained by Non-Player characters in the game. 
 * Side quests would not be apparent or deliberately known to the user when first acquired.
 
+Scenarios
+* User selects one of the side quests in the pause menu, and it prompts up a mini box, showing a short description with any NPC interactions to refer to.
+* User completes the last step of the side quest, and it will disappear from the main quest area. 
+
 ### User Actions
 * User clicks on the side quest area in the pause menu
 
@@ -168,6 +177,9 @@ Prototype by William C
 
 
 
+Scenarios 
+* User interacts with the NPC, It props up a dialogue box in front of the main screen showing text related to the stage and event.
+* User forgets information from the NPC, so they interact again, and the NPC will give a shortened but direct dialogue to emphasize what was said. 
 
 User Action
 
@@ -191,6 +203,11 @@ Prototype by William C
 
 * The additional feature will have the user have an additional dialogue option that will allow the user to interact with the NPC AI(either illama for local build initially, or will go for Claude or Gemini) 
 * The User will have their action be manually inputted by their own imagination, and the AI will check for keywords and output a filtered response that will either give them a hint towards the main objective or be a comedic statement. 
+
+
+Scenarios 
+* User inputs a certain response to the NPC, and the NPC will interact with them, giving them a positive or negative response to the user's response. 
+* User enters a response, and it is considered a negative response, denying the user the chance to receive an item from the NPC. 
 
 User Action
 * User can select default prompts, manually added, or an additional text box that the user can add their own response to the NPC. 
