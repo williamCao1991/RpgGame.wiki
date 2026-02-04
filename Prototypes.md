@@ -188,15 +188,15 @@ Prototype by William C
 
 # Stage Maps
 
-<img width="287" height="197" alt="starting_cave" src="https://github.com/user-attachments/assets/de7ae7b5-f162-4de0-b4da-cb002191fdb5" />
+<img width="720" height="480" alt="starting_cave" src="https://github.com/user-attachments/assets/de7ae7b5-f162-4de0-b4da-cb002191fdb5" />
 
-<img width="392" height="257" alt="Wild_West_Stage" src="https://github.com/user-attachments/assets/04bcc570-9a4f-4b97-87e4-77ef0290fe95" />
+<img width="720" height="480" alt="Wild_West_Stage" src="https://github.com/user-attachments/assets/04bcc570-9a4f-4b97-87e4-77ef0290fe95" />
 
-<img width="390" height="245" alt="Wonderous_Land_of_Magic" src="https://github.com/user-attachments/assets/78b8227c-513e-4443-a6b7-a7ca38135077" />
+<img width="720" height="480" alt="Wonderous_Land_of_Magic" src="https://github.com/user-attachments/assets/78b8227c-513e-4443-a6b7-a7ca38135077" />
 
-<img width="395" height="242" alt="lava_city" src="https://github.com/user-attachments/assets/f17b1790-3682-40e6-aa76-4fb1e1886537" />
+<img width="720" height="480" alt="lava_city" src="https://github.com/user-attachments/assets/f17b1790-3682-40e6-aa76-4fb1e1886537" />
 
-<img width="392" height="242" alt="Long_Line_O_Doom" src="https://github.com/user-attachments/assets/a299a0e0-01a0-499b-9f57-f0966ba65291" />
+<img width="720" height="480" alt="Long_Line_O_Doom" src="https://github.com/user-attachments/assets/a299a0e0-01a0-499b-9f57-f0966ba65291" />
 
 
 
