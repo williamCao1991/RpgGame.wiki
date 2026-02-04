@@ -6,13 +6,21 @@
 
 <img width="671" height="442" alt="Screenshot 2026-01-29 232658" src="https://github.com/user-attachments/assets/df267934-8861-4113-9cca-a875f9595663" />
 
+### Scenario
 * When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application.  
 * Background image of the home-screen is scenery resembling the game's environment.<br>
 
 <img width="681" height="245" alt="Screenshot 2026-01-29 232705" src="https://github.com/user-attachments/assets/247923ae-13f7-49be-93d7-25bc178e3b0b" />
 
+### Scenario
+* Users can load game files from previous sessions if they were saved prior to exiting.
 * When the user clicks on load game, a pop-up appears in front of the home-screen showing save information.  
-* User is asked to confirm to load the game.  
+### User Action
+* The user can select "Load Game" from the main menu
+* If there is a saved file, the user must confirm to load the game.  
+* If there is no save file, the user must confirm to create a new save.
+### System Reaction
+* Once the user clicks on "Load Game", the system displays a pop-up window prompting if the user wants to load their previous save file.
 * If no save file is found, user is prompted to create new save.<br>
 
 
