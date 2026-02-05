@@ -258,13 +258,23 @@ Prototype by William C
 
 # Stage Maps
 
+* Starting Cave Substage
+
 <img width="720" height="480" alt="starting_cave" src="https://github.com/user-attachments/assets/de7ae7b5-f162-4de0-b4da-cb002191fdb5" />
+
+* Stage 1
 
 <img width="720" height="480" alt="Wild_West_Stage" src="https://github.com/user-attachments/assets/04bcc570-9a4f-4b97-87e4-77ef0290fe95" />
 
+* Stage 2
+
 <img width="720" height="480" alt="Wonderous_Land_of_Magic" src="https://github.com/user-attachments/assets/78b8227c-513e-4443-a6b7-a7ca38135077" />
 
+* Stage 3
+
 <img width="720" height="480" alt="lava_city" src="https://github.com/user-attachments/assets/f17b1790-3682-40e6-aa76-4fb1e1886537" />
+
+*Boss Substage
 
 <img width="720" height="480" alt="Long_Line_O_Doom" src="https://github.com/user-attachments/assets/a299a0e0-01a0-499b-9f57-f0966ba65291" />
 
