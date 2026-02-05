@@ -1,7 +1,7 @@
 # Main Tutorials
 Gamemaker provides it's own tutorials that cover the basics very well.
 
-Installation Link: https://gamemaker.io/en
+* Installation Link: https://gamemaker.io/en
 
 * Movement and Enemies: https://www.youtube.com/watch?v=1J5EydrnIPs
 
