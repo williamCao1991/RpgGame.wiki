@@ -273,6 +273,14 @@ Prototype by William C
 * There are at present 5 stages, 3 main stages, the starting stage, and the boss stage.
 * Each stage has several main areas to explore and different items and enemies to find and fight.
 
+### Scenarios
+
+1. User walks around stage using WASD and the system makes the camera follow the avatar while also passively calculating encounter chance every 3rd tile.
+
+2. User collects objects around the 3 main stages by walking into them (3 class collectibles, 1 boss unlock collectible per stage) and the program removes the object from the map and adds them to the players found objects. System also calculates every 3 tiles if there is an enemy encounter with 0 being no enemies and 1-4 being an enemy encounter of equal amount.
+
+3. When player reaches end of stage, system sends player to next stage unless it's the stage 3 to boss stage transition which system then checks if all boss unlock collectibles are collected.
+
 ### User Actions
 1. User utilizing WASD is able to navigate the different stages.
 
@@ -285,7 +293,7 @@ Prototype by William C
 ### System Re-Action
 1a. The camera follows the player avatar to ensure the character remains in frame.
 
-1b. Random chance to encounter enemies of different types and amount based on stage and weighted percentages, with 3 different types per stage and encounter amounts ranging from 1-4. Only occurs on the 3 main stages.
+1b. Random chance to encounter enemies of different types and amount based on stage and weighted percentages, with 3 different types per stage and encounter amounts ranging from 0-4. Only occurs on the 3 main stages.
 
 2a. Prevents avatar from moving over or past barrier object.
 
