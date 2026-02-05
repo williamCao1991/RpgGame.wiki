@@ -131,21 +131,64 @@ Prototype by Shane Gilchrist
 # Setting's Page
 
 ![166ef9af-02cc-4720-ba46-a3d2b3f079a8](https://github.com/user-attachments/assets/52d58201-801d-4f33-ac8c-aba126696c31)
-* User able to change sound by clicking the "-" and "+" buttons
-* User would click controls button and a new page would appear where the user would be then able to change key binds
-* User would click on the resolution button and a new page would appear with resolution options (3)
-* User can change difficulty by clicking the provided difficulty options (easy, medium, hard)
-* User able to leave setting's page at any time by clicking the 'X' at the top right 
 
-Controls page
-* user would be able to change any of the key binds by clicking the key bind they want to change and enter the new key bind
-* User can leave the controls page at any time by clicking the 'X' at the top right
+## Scenario
 
-Resolution page
-* user can change the resolution of the game by selecting one of the 3 options
-* user can leave the resolution page at anytime by clicking the 'X' at the top right
+### Setting Page
+* User wants to change the sound volume so the user click either the "+" or "-"
+* User wants to change the controls of the game so the user clicks on the controls button
+* User wants to change the resolution of the game so the user clicks the resolution button
+* User wants to change the difficulty of the game so the user clicks one of the 3 options (easy, medium, hard)
+### Controls Pop Up
+* User changes their controls
+* User closes pop up 
+### Resolution Pop Up
+* User changes resolution and closes the resolution pop up 
+
+
+## User Actions
+
+### Setting page
+* Clicks the “–” or “+” buttons to adjust sound
+* Clicks the Controls button
+* Clicks the Resolution button
+* Clicks one of the difficulty options (Easy, Medium, Hard)
+* Clicks the “X” button to exit the settings page
+### Controls Pop Up
+* Clicks a key bind they want to change
+* Presses a new key to assign it
+* Clicks the “X” button to exit the controls page
+### Resolution Pop Up
+* Selects one of the three resolution options
+* Clicks the “X” button to exit the resolution page
+
+## System Reactions
+
+### Setting page 
+* Increases or decreases the game’s sound level
+* Opens the Controls pop up
+* Opens the Resolution pop up
+* Updates and applies the selected difficulty level
+* Closes the settings page and returns to the previous screen
+### Controls Pop Up
+* Highlights the selected key bind
+* Updates the key bind to the newly entered key
+* Saves the updated control configuration
+* Closes the controls page and returns to the settings page
+### Resolution Pop Up
+* Applies the selected screen resolution
+* Updates the display to match the new resolution
+* Closes the resolution page and returns to the settings page
+
+
 
 Prototype made by Jovani Rivera-Hernandez
+
+
+
+
+
+
 # Combat Screen
 
 <img width="800" height="1100" alt="Combat Prototype-1" src="https://github.com/user-attachments/assets/4f2bf1ce-b9b5-43fa-8208-824e2070bae4" />
