@@ -143,8 +143,8 @@ Prototype by Shane Gilchrist
 * User changes their controls
 * User closes pop up 
 ### Resolution Pop Up
-* User changes resolution and closes the resolution pop up 
-
+* User choses one of the resolution options
+* User closes pop up 
 
 ## User Actions
 
