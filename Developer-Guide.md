@@ -1,5 +1,7 @@
-Installation Link: https://gamemaker.io/en
+# Main Tutorials
 Gamemaker provides it's own tutorials that cover the basics very well.
+
+Installation Link: https://gamemaker.io/en
 
 * Movement and Enemies: https://www.youtube.com/watch?v=1J5EydrnIPs
 
@@ -10,4 +12,10 @@ Gamemaker provides it's own tutorials that cover the basics very well.
 * Finishing Touches: https://www.youtube.com/watch?v=CrRLlzHoW1M
 
 # Extra Tutorials for fun.
+
+* XP and Leveling: https://www.youtube.com/watch?v=HqmQAoPdZ2U
+
+* Real-time Combat: https://www.youtube.com/watch?v=xr0mqIy6DAU&t=4s
+
+* Bug-fixing Assistance: https://www.youtube.com/watch?v=2JDkTIk2OkI
 
