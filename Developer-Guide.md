@@ -7,11 +7,11 @@ Gamemaker provides it's own tutorials that cover the basics very well.
 
 * Turn-based Battle: https://www.youtube.com/watch?v=NB6uYFmTzWU
 
+# Extra Tutorials for Fun.
+
 * Dialogue: https://www.youtube.com/watch?v=wTJgnxJ6M-I
 
 * Finishing Touches: https://www.youtube.com/watch?v=CrRLlzHoW1M
-
-# Extra Tutorials for Fun.
 
 * XP and Leveling: https://www.youtube.com/watch?v=HqmQAoPdZ2U
 
