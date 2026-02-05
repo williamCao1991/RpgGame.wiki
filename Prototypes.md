@@ -274,7 +274,7 @@ Prototype by William C
 
 <img width="720" height="480" alt="lava_city" src="https://github.com/user-attachments/assets/f17b1790-3682-40e6-aa76-4fb1e1886537" />
 
-*Boss Substage
+* Boss Substage
 
 <img width="720" height="480" alt="Long_Line_O_Doom" src="https://github.com/user-attachments/assets/a299a0e0-01a0-499b-9f57-f0966ba65291" />
 
