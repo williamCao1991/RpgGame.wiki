@@ -11,7 +11,7 @@ Gamemaker provides it's own tutorials that cover the basics very well.
 
 * Finishing Touches: https://www.youtube.com/watch?v=CrRLlzHoW1M
 
-# Extra Tutorials for fun.
+# Extra Tutorials for Fun.
 
 * XP and Leveling: https://www.youtube.com/watch?v=HqmQAoPdZ2U
 
