@@ -252,6 +252,7 @@ Prototype made by Jonathon Krajeski
 
 * The main quest will be similar to Side Quest as well, and will be apparent and will automatically update after each story's progressive checkpoint is manually made. 
 * The Main quest will pop up on the User screen whenever it is first introduced as a prompt Text on the screen. 
+* The User forgets to talk to the NPC that provides the quest. The user will receive the main quest automatically when progressing through the first stage. 
 
 Scenarios
 * User completes a step of the main quest, then a new step statement will appear in the main quest, directing the user to a new stage.
@@ -275,9 +276,12 @@ Prototype by William C
 * The Side quest is only obtained by Non-Player characters in the game. 
 * Side quests would not be apparent or deliberately known to the user when first acquired.
 
-Scenarios
+
+### Scenarios
 * User selects one of the side quests in the pause menu, and it prompts up a mini box, showing a short description with any NPC interactions to refer to.
-* User completes the last step of the side quest, and it will disappear from the main quest area. 
+* User completes the last step of the side quest, and it will disappear from the main quest area in the user screen while playing through the game and the pause menu. 
+* User did not receive a side quest when choosing the right options for an NPC. The System will check the NPC's dialogue response to the user, and if the user did not receive a negative response. Then the NPC will still provide the chance of giving the user a side quest. 
+* If the POI did not provide a side quest for the user due to a bug. The system will validate the user input if they have interacted with the POI. Always providing the user with an option to receive the side quest. 
 
 ### User Actions
 * User clicks on the side quest area in the pause menu
@@ -292,17 +296,19 @@ Prototype by William C
 
 
 
-Scenarios 
+### Scenarios 
 * User interacts with the NPC, It props up a dialogue box in front of the main screen showing text related to the stage and event.
 * User forgets information from the NPC, so they interact again, and the NPC will give a shortened but direct dialogue to emphasize what was said. 
+* User did not talk to an NPC in a previous stage. They would not be able to interact with the NPC again due to their moving on.
+* The User exits the game while talking to an NPC. The NPC dialogue will reset their dialogue due to the crash of the game.  
 
-User Action
+### User Action
 
 * Using the interact button; user can click and skip dialogue if they have played the game before
 * User can re-interact with the NPC, allowing them to see the dialogue again. 
 
 
-System Re-Action
+### System Re-Action
 
 * The NPC will show the prompted dialogue manually made for the user.
 * The NPC once interacted again and forward from then on after the initial interaction. They will provide a shorter and direct prompt for the user to quickly remember the main takeaways from the NPC.
@@ -318,16 +324,16 @@ Prototype by William C
 
 * The additional feature will have the user have an additional dialogue option that will allow the user to interact with the NPC AI(either illama for local build initially, or will go for Claude or Gemini) 
 * The User will have their action be manually inputted by their own imagination, and the AI will check for keywords and output a filtered response that will either give them a hint towards the main objective or be a comedic statement. 
+* The user inputs a response that is unable to be understood by the AI. The Game will provide a default response according to the NPC's dialogue. 
 
-
-Scenarios 
+### Scenarios 
 * User inputs a certain response to the NPC, and the NPC will interact with them, giving them a positive or negative response to the user's response. 
 * User enters a response, and it is considered a negative response, denying the user the chance to receive an item from the NPC. 
 
-User Action
+### User Action
 * User can select default prompts, manually added, or an additional text box that the user can add their own response to the NPC. 
 
-System Reaction
+### System Reaction
 
 * The NPC or AI will return to the user either a generated response to the user's unique statement or the closest response first if it's a certain degree of similarity to the defaults. 
 
