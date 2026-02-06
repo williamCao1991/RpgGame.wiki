@@ -193,22 +193,56 @@ Prototype made by Jovani Rivera-Hernandez
 
 <img width="800" height="1100" alt="Combat Prototype-1" src="https://github.com/user-attachments/assets/4f2bf1ce-b9b5-43fa-8208-824e2070bae4" />
 
-### User Actions
-* Esc to pause - Go to pause screen
+## Scenario
+* User presses esc key and the game pauses and brings up the pause screen
+* User creates action queue, the game follows the queue
+## User Actions
+* Esc to pause
+    * Go to pause screen
+* Player Can queue actions to occur during turn
+* Attack
+    * Costs 1 ENG to attack, damage based on ATK stat
+* Recover
+    * Costs 3 ENG to recover health, amount based on DEF and MAG
 * Change class button
-* Combat mini-game
-* > Adventurer/Knight - Slider/timing mini-game
-* > Mage - Typing mini-game
-* > Rogue - Higher lower mini-game
-### System Reactions
+    * Changing class costs 1 ENG
+* Charge
+* Option to Skip turn and regenerate extra ENG instead
+* After Player turn enemy attacks
+* Enemy stats(ATK, DEF, AGI, MAG) change based on area
+    * First stage, lower stats, Second medium, Third high, boss highest
+    * Three enemy types per area will determine the dispersion of the stats between ATK, DEF, AGI, and MAG
+## System Reactions
 * Esc brings up the pause menu
 * Combat occurs, user chooses actions for turn
-* > Options to add to turn: Attack/recover/Charge/Class change
-* User ends turn and dequeuing starts
-* > Charge = skip turn, but regain 3x ENG
-* > Adventurer/Knight mini-game - Slider starts going back and forth when class attack is up
-* > Mage mini-game - Timer starts as soon as mage attack is up
-* > Rogue mini-game - Player chooses number, system determines whether it is a success
+    * End turn button starts dequeuing
+    * Options to add to turn queue: Attack/recover/Charge/Class change
+* Attack
+    * Removes 1 ENG and calculates attack based on the current class
+    * Adventurer Class - ATK 2, DEF 2, AGI 2, MAG 2
+        * Slider/timing mini-game
+        * Slider will move back and forth, User must click at the green 
+    * Knight Class - ATK 3, DEF 5, AGI 2, MAG 2
+        * Slider/timing mini-game
+        * Slider will move back and forth, User must click at the green 
+    * Mage Class- ATK 5, DEF 1, AGI 1, MAG 5
+        * Typing mini-game
+        * Success is based on speed of typing and accuracy of spelling
+        * There will be a time limit the fails the check if the time expires
+    * Rogue Class - ATK 3, DEF 3, AGI 5, MAG 1
+        * Higher lower mini-game
+        * The system chooses a number, then selects the range either equal to or higher than, or equal to or lower than that number. 
+* Certain enemies are more likely to choose higher or lower numbers, which will be hinted at through NPC dialogue
+* Recover
+    * Removes 3 ENG and restores 
+* Charge
+    * Removes 0 ENG a charge only occurs if the user presses end turn 
+* Change class button
+    * A popup will appear with 4 options, Adventurer, Knight, Mage, and Rogue
+* “???” will be shown for classes that are not yet unlocked. 
+* When a class is chosen the switch will be stored in a queue along with other actions
+* Combat ends when either player or enemy dies
+    * If player dies, goes to death screen
 
 Prototype made by Jonathon Krajeski
 
