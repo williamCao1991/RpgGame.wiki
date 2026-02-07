@@ -207,7 +207,7 @@ Prototype made by Jovani Rivera-Hernandez
 * Change class button
     * Changing class costs 1 ENG
 * Charge
-* Option to Skip turn and regenerate extra ENG instead
+    * Option to Skip turn and regenerate extra ENG instead
 * After Player turn enemy attacks
 * Enemy stats(ATK, DEF, AGI, MAG) change based on area
     * First stage, lower stats, Second medium, Third high, boss highest
