@@ -254,7 +254,7 @@ Prototype made by Jonathon Krajeski
 * The Main quest will pop up on the User screen whenever it is first introduced as a prompt Text on the screen. 
 * The User forgets to talk to the NPC that provides the quest. The user will receive the main quest automatically when progressing through the first stage. 
 
-Scenarios
+### Scenarios
 * User completes a step of the main quest, then a new step statement will appear in the main quest, directing the user to a new stage.
 * User can click on the main quest section in the pause menu, allowing a full description of the main quest and the step the user is at, and the NPC interaction with the user. 
 
