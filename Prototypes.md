@@ -235,16 +235,20 @@ Prototype made by Jovani Rivera-Hernandez
     * Adventurer Class - ATK 2, DEF 2, AGI 2, MAG 2
         * Slider/timing mini-game
         * Slider will move back and forth, User must click at the green 
+        * There will be a success range with a perfect section, and a success section, perfect will be a  strong attack, good will be a standard attack
     * Knight Class - ATK 3, DEF 5, AGI 2, MAG 2
         * Slider/timing mini-game
         * Slider will move back and forth, User must click at the green 
+        * There will be a success range with a perfect section, and a success section, perfect will be a  strong attack, good will be a standard attack
     * Mage Class- ATK 5, DEF 1, AGI 1, MAG 5
         * Typing mini-game
-        * Success is based on speed of typing and accuracy of spelling
+        * Success is based on speed of typing and accuracy of spelling, a misspell will fail the attack, no backspacing
         * There will be a time limit the fails the check if the time expires
+        * Quick typing will cause a stronger attack
     * Rogue Class - ATK 3, DEF 3, AGI 5, MAG 1
         * Higher lower mini-game
         * The system chooses a number, then selects the range either equal to or higher than, or equal to or lower than that number. 
+        * If player is in successful range, it is a good attack, if on the number, then a strong attack
 * Certain enemies are more likely to choose higher or lower numbers, which will be hinted at through NPC dialogue
 * Recover
     * Removes 3 ENG and restores 
@@ -252,8 +256,8 @@ Prototype made by Jovani Rivera-Hernandez
     * Removes 0 ENG a charge only occurs if the user presses end turn 
 * Change class button
     * A popup will appear with 4 options, Adventurer, Knight, Mage, and Rogue
-* “???” will be shown for classes that are not yet unlocked. 
-* When a class is chosen the switch will be stored in a queue along with other actions
+    * “???” will be shown for classes that are not yet unlocked. 
+    * When a class is chosen the switch will be stored in a queue along with other actions
 * Combat ends when either player or enemy dies
     * If player dies, goes to death screen
 
