@@ -108,16 +108,29 @@ Prototype by Shane Gilchrist
 # Achievements List Page  
 
 <img width="720" height="480" alt="Screenshot 2026-01-26 001517" src="https://github.com/user-attachments/assets/d6ca20c4-2f32-47b3-9b4f-ae5759d4ebb9" /><br>
-* Once the user clicks on achievements, the page will load all achievements starting at top of list/page.  
-* Sub-boxes are utilized for individual achievements including an image and description of the achievement.<br>
+* Menu Screen
 
 <img width="720" height="480" alt="Screenshot 2026-01-26 001552" src="https://github.com/user-attachments/assets/f761fcc8-9cc2-47fc-88ba-48cb6d077133" /><br>
-* As achievements are completed, their image will appear and the text box containing description will fill in transparency.
-* Completed achievements will have an image which resembles the achievement while incomplete achievements will stay with a '?' symbol.<br>
+* Achievement Specifics
 
 <img width="720" height="480" alt="Screenshot 2026-01-26 001527" src="https://github.com/user-attachments/assets/08d8ad7a-e1e5-426f-85c0-f30723e3aafb" /><br>
-* Users can utilize side scroll bar to see achievements at the end of the achievements page.  
-* The "back" button can be used to exit out of the achievements page at any time.<br>  
+* Scroll Bar Utilization
+
+### Scenarios
+* When the user opens the achievements page, it will automatically display the page title, all achievements in alphabetical order, and a back button.
+* Uncompleted achievements have icons with '?' symbols to identify incompletion, a visible title which hints at the specific achievement criteria, and space for an achievement description once the achievement is completed.
+* Once achievements are completed, their icons will be replaced with pictures that reference/correspond to the achievement. Their titles will still be visible as well as their description text which will now be visible.
+* Users cannot interact with the actual achievement sub-box.
+
+### User Actions
+* Users can utilize the scroll bar to see achievements at the end of the page.
+* The back button can be used to immediately exit out of the achievements page.
+
+### System Reactions
+* At first all achievements are incomplete, therefore only the title is visible to see inside of each achievement sub-box, icons are '?' symbols, and there is no description. Though after achievement completion, the icon and description will immediately be visible to users.
+* If a user clicks and drags along the scroll bar, the achievements page scrolls down to the desired location up to the end of the page.  
+* Once the back button is clicked, the achievements page immediately closes.
+
 Prototype by Shane Gilchrist
 
 
