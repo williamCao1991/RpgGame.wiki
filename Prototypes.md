@@ -16,7 +16,7 @@
 
 ### Main Menu System Reaction
 * The game loads up assets/resources and brings user to main menu.
-* After the settings box is selected, the game window changes from the main menu to the settings menu.
+* After the settings box is selected, the settings window will open in front of the main menu.
 
 <img width="681" height="245" alt="Screenshot 2026-01-29 232705" src="https://github.com/user-attachments/assets/247923ae-13f7-49be-93d7-25bc178e3b0b" />
 
