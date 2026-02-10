@@ -407,7 +407,7 @@ Prototype by William C
 
 2a. Prevents avatar from moving over or past barrier object.
 
-3a. Collectible object gets removed from world map and gets registered to characters inventory. 
+3a. Collectible object gets removed from world map and gets registered to a counter that can be seen through achievements. 
 
 3b. In the event all 3 class collectibles for the same class are picked up, unlock that class. 
 
