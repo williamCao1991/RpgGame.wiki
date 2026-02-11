@@ -10,16 +10,18 @@
 
 
 ### Main Menu Scenario
-* When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application.  
+* When the application starts, users are presented with the home-screen, including the title, settings, achievements page, options to load new or saved games, as well as an option to quit the application.  
 * Background image of the home-screen is scenery resembling the game's environment.<br>
 
 ### Main Menu User Action
 * To open the game, user starts the application on their computer.
 * Inside the main menu, users can click the settings box
+* Users can click the achievements box in order to view achievements page.
 
 ### Main Menu System Reaction
 * The game loads up assets/resources and brings user to main menu.
 * After the settings box is selected, the settings window will open in front of the main menu.
+* When the achievements box is clicked, the achievements page will open in front of main menu screen.
 
 <img width="681" height="245" alt="Screenshot 2026-01-29 232705" src="https://github.com/user-attachments/assets/247923ae-13f7-49be-93d7-25bc178e3b0b" />
 
@@ -75,17 +77,19 @@ Prototype made by Shane Gilchrist
 ![image1](https://github.com/user-attachments/assets/c7949a28-1515-4a22-baa2-3823303d666f)
 
 ### Pause Menu Scenario
-* If the user presses the pause screen key during the game, a new window displays the Pause Screen. This includes the Pause Screen title, and four options to continue, save, and exit the game as well as access the setting's page.
+* If the user presses the pause screen key during the game, a new window displays the Pause Screen. This includes the Pause Screen title, and five options to continue, save, exit the game, access the achievements page as well the setting's page.
 
 ### Pause Menu User Action
 * User presses the pause screen key while the gameplay is running.
 * In the pause screen, users can select continue game to return to the gameplay screen.
 * Users can click on the setting's box inside of the pause menu to access the settings window.
+* Users can click on the achievements box to access the achievements page.
 
 ### Pause Menu System Reaction
 * Once user presses the pause screen key, the pause screen menu will display and the gameplay will freeze.
 * If the user selects "Continue Game" inside of the pause screen, the screen switches back to the gameplay screen, and the gameplay resumes from current state.
 * Once the user clicks the settings box, the settings window will open in front of pause screen.
+* The achievements page opens up in front of the pause screen if the user clicks on achievements box.
 
 ![20260131_222502364_iOS](https://github.com/user-attachments/assets/30ff8c5a-d528-4e9b-a1eb-bbc532734420)
 
