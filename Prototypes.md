@@ -6,7 +6,8 @@
 
 # Main Menu Screen  
 
-<img width="671" height="442" alt="Screenshot 2026-01-29 232658" src="https://github.com/user-attachments/assets/df267934-8861-4113-9cca-a875f9595663" />
+![image0](https://github.com/user-attachments/assets/2566b8e1-31b2-46f3-929b-a2681a5eb473)
+
 
 ### Main Menu Scenario
 * When the application starts, users are presented with the home-screen, including the title, settings, options to load new or saved games, as well as an option to quit the application.  
@@ -71,7 +72,7 @@ Prototype made by Shane Gilchrist
 
 # Pause Menu  
 
-![20260131_222502364_iOS 2](https://github.com/user-attachments/assets/835ae8f4-1d2a-4037-99a0-a0d0825f8345)
+![image1](https://github.com/user-attachments/assets/c7949a28-1515-4a22-baa2-3823303d666f)
 
 ### Pause Menu Scenario
 * If the user presses the pause screen key during the game, a new window displays the Pause Screen. This includes the Pause Screen title, and four options to continue, save, and exit the game as well as access the setting's page.
