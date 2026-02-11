@@ -1,4 +1,4 @@
-# Flow Chart
+# User Flow Diagram
 
 ![PopReflex](https://github.com/user-attachments/assets/f45dbdf8-3bba-4952-9183-eecb09c936ca)
 
