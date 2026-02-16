@@ -12,7 +12,8 @@
 | Classes | stats[list], className[str], unlockable[items], unlockableStatus[bool], sprite[img], skillCheck[func] |
 
 ### Entity Relationship Diagram (ERD):
-<img width="3723" height="1809" alt="erdplus(2)" src="https://github.com/user-attachments/assets/b817f865-555a-4f6a-9858-6d2824c3ab21" />
+<img width="720" height="480" alt="erdplus(3)" src="https://github.com/user-attachments/assets/6d8f1698-0aa8-448d-a974-23c438334580" />
+
 
 
 ### Component Model:
