@@ -1,5 +1,5 @@
 ### Data Table
-| Model Name | Fields |
+| ****Model Name**** | ****Fields**** |
 | :-- | :--: |
 | Player | class[type], name[str], health[int], sprite[img], item[list], playerAchievements[Achievements] |
 | Enemy | name[str], sprite[img], health[int], stats[list], enemyType[int] |
