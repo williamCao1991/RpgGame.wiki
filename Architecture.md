@@ -17,3 +17,4 @@
 
 
 ### Component Model:
+![C4 Component Diagram](https://github.com/user-attachments/assets/6c7199c7-47d4-489d-ba69-bec12442ab78)
