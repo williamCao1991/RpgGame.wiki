@@ -1,4 +1,4 @@
-### Data Table
+### Data Table:
 | ****Model Name**** | ****Fields**** |
 | :-- | :--: |
 | Player | class[type], name[str], health[int], sprite[img], item[list], playerAchievements[Achievements] |
@@ -11,5 +11,7 @@
 | Achievement | Title[str], completion[bool], Dsescription[str] |
 | Classes | stats[list], className[str], unlockable[items], unlockableStatus[bool], sprite[img], skillCheck[func] |
 
-### Domain Model:
+### Entity Relationship Diagram (ERD):
+<img width="4704" height="1809" alt="ERD_CSC450" src="https://github.com/user-attachments/assets/62b41fbf-9a33-4a0b-aa52-f392a0d8a529" />
+
 ### Component Model:
