@@ -1,6 +1,15 @@
 ### Data Table
 | Model Name | Fields |
 | :-- | :--: |
-| Player | Class[type], Name[str], health[int], sprite[img], item[list], player_achievements[Achievements] |
+| Player | class[type], name[str], health[int], sprite[img], item[list], playerAchievements[Achievements] |
+| Enemy | name[str], sprite[img], health[int], stats[list], enemyType[int] |
+| Map | sprites[img], encounter[fit], items[list], itemPos[list], playerPos[list], npcLocation[list], bossLocation[list] |
+| NPC | Name[str], sprite[img], description[str] |
+| Save Data | playerData[player], mapData[map] |
+| Items | name[str], sprite[img], description[str] |
+| Music/SFX | musicTrack[media], soundEffects[media] |
+| Achievement | Title[str], completion[bool], Dsescription[str] |
+| Classes | stats[list], className[str], unlockable[items], unlockableStatus[bool], sprite[img], skillCheck[func] |
+
 ### Domain Model:
 ### Component Model:
