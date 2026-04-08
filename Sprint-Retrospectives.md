@@ -5,3 +5,7 @@ Shane, Jon, Austin, Jovani, William
 # # Sprint 3 Retrospective
 Shane, Jon, Austin, Jovani, William
 * Jovani's section had little to no issues. We can finish our code earlier. Earlier code freeze will be enforced.
+
+# # Sprint 4 Retrospective
+Shane, Jon, Austin, Jovani, William
+* we communicated well and met the code freeze. We could get more done on the next sprint. we will implement more features in the next sprint.
