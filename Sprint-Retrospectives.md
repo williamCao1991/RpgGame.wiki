@@ -9,3 +9,7 @@ Shane, Jon, Austin, Jovani, William
 # # Sprint 4 Retrospective
 Shane, Jon, Austin, Jovani, William
 * we communicated well and met the code freeze. We could get more done on the next sprint. we will implement more features in the next sprint.
+
+# # Sprint 5 Retrospective
+Shane, Jon, Austin, Jovani, William
+* We got a lot of features implemented. We could show what each person is specifically doing during the sprint. We will polish and finish the first version of the game.
