@@ -7,11 +7,11 @@ Sit back and have some fun, with our 2D, multi-classed, RPG game. Explore your w
 Slack - https://450-sp26.slack.com/archives/C0A8S7J86VD
 
 # Team Members 
-* Jonathon Krajeski(Project Manager) - jonathonkrajeski@gmail.com
-* Austin Crenshaw(Lead Developer) - ac1888@uncw.edu
-* Shane Gilchrist(Developer) - sag7827@uncw.edu
-* William Cao(Developer) - wc2754@uncw.edu
-* Jovani Rivera(Developer) - jr4600@uncw.edu
+* Jonathon Krajeski(Project Manager) 
+* Austin Crenshaw(Lead Developer)
+* Shane Gilchrist(Developer) 
+* William Cao(Developer) 
+* Jovani Rivera(Developer) 
 
 # Features
 ## Must have
